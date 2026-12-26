@@ -1,8 +1,8 @@
 {
   "packageName": "dev.skyput.volumetalk",
-  "versionCode": 10,
-  "versionName": "0.7.0",
-  "size": 95638,
-  "sha256": "8e57a404c6a93d2f3cc687939580449a10963460da652a9da082c4ca76508f93",
-  "apkFile": "Volume-Talk-0.7.0.apk"
+  "versionCode": 11,
+  "versionName": "0.8.0",
+  "size": 108073,
+  "sha256": "4d447f98e062db379e5b9642dbcd3befbe2e49786046cdcf97055bf33ebd476a",
+  "apkFile": "Volume-Talk-0.8.0.apk"
 }
